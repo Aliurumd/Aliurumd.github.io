@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./normalize.css" rel="stylesheet" />
+    <link href="./style.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header">
+      <img src="./avatar.png" alt="avatar" class="header__avatar" />
+      <h1 class="header__title">Дмитрий Разумов</h1>
+      <h3 class="header__subtitle">Спортсмен + Инженер + Тестировщик</h3>
+    </header>
+    <main>
+      <section class="links">
+        <h2 class="links__header">Личные ссылки</h2>
+        <ul class="links__container">
+          <li class="links__link">
+            <p class="links__title">Телеграм</p>
+            <a class="linsk__link" href="http://t.me/razumov_1999">razumov_1999</a>
+          </li>
+          <li class="links__link">
+            <p class="links__title">Эл. почта</p>
+            <a class="linsk__link" href="mailto:razumov_1999@mail.ru"
+              >razumov_1999@mail.ru</a>
+          </li>
+          <li class="links__link">
+            <p class="links__title">Гит</p>
+            <a class="linsk__link" href="https://github.com/Aliurumd/">Aliurumd</a>
+          </li>
+        </ul>
+      </section>
+        
+      <div class="cards">
+          <div class="card">
+              <div class="card__title">Спортсмен</div>
+              <div class="tooltip">
+                  <img src="./sport.png" alt="sport"/>
+                  <ul class="tooltip-list">
+                    <li>Мастер спорта России по лёгкой атлетике</li>
+                    <li>Член сборной России</li>
+                    <li>Победитель Игр БРИКС</li>
+                    <li>Чемпион России</li>
+                    <li>Призер и победитель Первенств россии</li>
+                  </ul>
+              </div>
+          </div>
+
+          <div class="card">
+              <div class="card__title">Инженер</div>
+              <div class="tooltip">
+                  <img src="./engineer.png" alt="engineer"/>
+                  <ul class="tooltip-list">
+                    <li>Выпускник Томского Политехнического Университета</li>
+                    <li>Направление: Автоматизация теплоэнергитических процессов и производств</li>
+                    <li>Автор международных научных статей по теплофизике</li>
+                  </ul>
+              </div>
+          </div>
+
+          <div class="card">
+              <div class="card__title">Тестировщик</div>
+              <div class="tooltip">
+                  <img src="./qa.png" alt="qa"/>
+                  <ul class="tooltip-list">
+                    <li>Ученик: QA studio</li>
+                    <li>Поток: Турин</li>
+                    <li>Помимо QA активно изучаю ЯП: Python</li>
+                  </ul>
+              </div>
+          </div>
+
+    </main>
+    <footer>
+      <button type = "button" class="button-link" href=""> Тут я отдыхаю... </button>
+    </footer>
+    <script type="text/javascript" src="js.js"></script>
+  </body>
+</html>
